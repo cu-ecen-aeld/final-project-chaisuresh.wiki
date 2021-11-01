@@ -18,7 +18,7 @@ We shall use Raspberry Pi as our Hardware for this project.
 We shall make use of our learnings in the assignments about socket communication for our project, since we use this to talk between out two R-Pis. We shall also use the learnings and usage of Buildroot that we studied in this course for this project.  
 
 ## New Content
-The light sensing is new content for us.
+The light sensing is new content for us. We plan to use 
 
 ## Shared Material 
 
