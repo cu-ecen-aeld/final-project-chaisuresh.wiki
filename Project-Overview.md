@@ -29,9 +29,9 @@ The light sensing is new content for us. We also need to explore and verify the 
 NA
 
 ## Source Code Organization
-Buildroot base for server will be in this [GithubLink](https://github.com/cu-ecen-aeld/final-project-chaisuresh)
+Buildroot base for server will be in this [Github Link](https://github.com/cu-ecen-aeld/final-project-chaisuresh)
 
-Buildroot base for client will be in this [GithubLink](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala) 
+Buildroot base for client will be in this [Github Link](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala) 
 
 Sensor data and other interface code will be in this 
 
