@@ -2,18 +2,23 @@ This page is a template for final project related scheduling tasks
 
 ## Helpful markdown links:
 [organizing-information-with-tables](https://help.github.com/en/articles/organizing-information-with-tables)
-
+# 2D Object Scanner 
 ## Overview
+The goal of this project is to create a 2D object scanner by creating an array of IR emitter-receiver LEDs or a Light Dependent Photoresistor and send this data over to another application via socket programming. The received data is then transformed into the corresponding shape/outline of the target object and displayed as a matrix. We will use Raspberry Pi for the same and have two Raspberry Pis talking via socket communication. The choice between LDR and IR sensors depends on the sensors available and their sensing angle as each sensor in our array needs to independently aquire data without the neighboring sensor disturbing it. 
 
 ## Target Build System
+We will use Buildroot for this project. 
 
 ## Hardware Platform
+We shall use Raspberry Pi as our Hardware for this project. 
 
 ## Open Source Projects Used
 
 ## Previously Discussed Contents
+We shall make use of our learnings in the assignments about socket communication for our project, since we use this to talk between out two R-Pis. We shall also use the learnings and usage of Buildroot that we studied in this course for this project.  
 
 ## New Content
+The light sensing is new content for us.
 
 ## Shared Material 
 
@@ -23,6 +28,7 @@ This page is a template for final project related scheduling tasks
 
 ## Team project members
 -Chaithra Suresh
+
 -Sharath Jonnala
 
 ## Schedule Page
