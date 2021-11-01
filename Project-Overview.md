@@ -29,9 +29,9 @@ The light sensing is new content for us. We also need to explore and verify the 
 NA
 
 ## Source Code Organization
-Buildroot base for server will be in this [Github Link](https://github.com/cu-ecen-aeld/final-project-chaisuresh)
+Buildroot base for Transmitter will be in this [Github Link](https://github.com/cu-ecen-aeld/final-project-chaisuresh)
 
-Buildroot base for client will be in this [Github Link](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala) 
+Buildroot base for Receiver will be in this [Github Link](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala) 
 
 Sensor data and other interface code will be in a shared repository which is yet to be created. 
 
@@ -44,13 +44,13 @@ Sensor data and other interface code will be in a shared repository which is yet
 Sharath's responsibilities: 
 * Create the 10x10 LED sensor array 
 * Process and organize the sensor data 
-* Compile and configure Buildroot for client
+* Compile and configure Buildroot for Receiver
 * Process the received data to mirror the scanned object
 
 
 Chaithra's responsibilities: 
 * Interfacing the sensor array with the R-Pi
-* Compile and configure Buildroot for server
+* Compile and configure Buildroot for Transmitter
 * Transmit over the socket
 * Receive data from the socket
 * Display this data in an appropriate format
