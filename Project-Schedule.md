@@ -11,9 +11,6 @@
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :x:  |     TBD          |  |
-| Sprint 1     | :x:       |   TBD           |  |
-| Sprint 1     | :x:                |    TBD           |  |
-| Sprint 2     | :x:       | TBD              |  |
-| Sprint 2     | :x:       | TBD              |  |
-| Sprint 3     | :x:      | TBD              |  |
+| Sprint 1     | :x:  |     Chaithra          |  [Buildroot configuration for Transmitter](https://github.com/cu-ecen-aeld/final-project-chaisuresh/issues/2)|
+| Sprint 1     | :x:       |   Chaithra          | [Decide and Order Sensors](https://github.com/cu-ecen-aeld/final-project-chaisuresh/issues/2) |
+| Sprint 1     | :x:                |  Sharath           | [Buildroot configuration for receiver](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala/issues/1) |
