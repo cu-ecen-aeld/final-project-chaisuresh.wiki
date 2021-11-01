@@ -33,7 +33,7 @@ Buildroot base for server will be in this [Github Link](https://github.com/cu-ec
 
 Buildroot base for client will be in this [Github Link](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala) 
 
-Sensor data and other interface code will be in this 
+Sensor data and other interface code will be in a shared repository which is yet to be created. 
 
 ## Team project members
 -Chaithra Suresh
