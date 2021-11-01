@@ -33,12 +33,24 @@ Buildroot base will in this [GithubLink](https://github.com/cu-ecen-aeld/final-p
 
 Sensor data and other interface code will be in this [GithubLink](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala) 
 
-## Group Overview
-
 ## Team project members
 -Chaithra Suresh
 
 -Sharath Jonnala
+
+## Group Overview
+Sharath's responsibilities: 
+* LED array 
+* Make the data ready to Transmit
+* Compile and configure Buildroot
+* Process the received data to mirror the scanned object
+
+
+Chaithra's responsibilities: 
+* Interfacing and getting sensor data to R-Pi
+* Transmit over the socket
+* Receive data from the socket
+* Display this image in an appropriate format
 
 ## Schedule Page
 
