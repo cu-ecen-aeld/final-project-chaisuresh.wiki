@@ -14,18 +14,24 @@ We will use Buildroot for this project.
 
 ## Hardware Platform
 We shall use Raspberry Pi as our Hardware for this project. 
+We are yet to decide if we will be using LDRs or IR LEDs as our sensing mechanism. 
 
 ## Open Source Projects Used
+NA
 
 ## Previously Discussed Contents
-We shall make use of our learnings in the assignments about socket communication for our project, since we use this to talk between out two R-Pis. We shall also use the learnings and usage of Buildroot that we studied in this course for this project.  
+We shall make use of our learnings in the assignments about socket communication for our project, since we use this to talk between out two Raspberry Pis. We shall also use the learnings and usage of Buildroot that we studied in this course for this project.  
 
 ## New Content
-The light sensing is new content for us. We plan to use 
+The light sensing is new content for us. We also need to explore and verify the socket communication between two Raspberry Pis on buildroot.  
 
 ## Shared Material 
+NA
 
 ## Source Code Organization
+Buildroot base will in this [GithubLink](https://github.com/cu-ecen-aeld/final-project-chaisuresh)
+
+Sensor data and other interface code will be in this [GithubLink](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala/) 
 
 ## Group Overview
 
