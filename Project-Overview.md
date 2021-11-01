@@ -3,7 +3,32 @@ This page is a template for final project related scheduling tasks
 ## Helpful markdown links:
 [organizing-information-with-tables](https://help.github.com/en/articles/organizing-information-with-tables)
 
+## Overview
+
+## Target Build System
+
+## Hardware Platform
+
+## Open Source Projects Used
+
+## Previously Discussed Contents
+
+## New Content
+
+## Shared Material 
+
+## Source Code Organization
+
+## Group Overview
+
+## Team project members
+-Chaithra Suresh
+-Sharath Jonnala
+
+## Schedule Page
+
 ## Status Icons
+
 Please use these status icons for the status column:
 
 :x: Not started (Issue should include DoD)
@@ -17,9 +42,9 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_plus_sign:  |     TBD          |  |
-| Sprint 1     | :red_circle:       |   TBD           |  |
+| Sprint 1     | :x:  |     TBD          |  |
+| Sprint 1     | :x:       |   TBD           |  |
 | Sprint 1     | :x:                |    TBD           |  |
-| Sprint 2     | :red_circle:       | TBD              |  |
-| Sprint 2     | :red_circle:       | TBD              |  |
-| Sprint 3     | :red_circle:       | TBD              |  |
+| Sprint 2     | :x:       | TBD              |  |
+| Sprint 2     | :x:       | TBD              |  |
+| Sprint 3     | :x:      | TBD              |  |
