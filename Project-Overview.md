@@ -4,7 +4,7 @@ This page is a template for final project related scheduling tasks
 [organizing-information-with-tables](https://help.github.com/en/articles/organizing-information-with-tables)
 # 2D Object Scanner 
 ## Overview
-The goal of this project is to create a 2D object scanner by creating an array of IR emitter-receiver LEDs or a Light Dependent Photoresistor and send this data over to another application via socket programming. The received data is then transformed into the corresponding shape/outline of the target object and displayed as a matrix. We will use Raspberry Pi for the same and have two Raspberry Pis talking via socket communication. The choice between LDR and IR sensors depends on the sensors available and their sensing angle as each sensor in our array needs to independently aquire data without the neighboring sensor disturbing it. 
+The goal of this project is to create a 2D object scanner by creating a 10x10 array of IR emitter-receiver LEDs or a Light Dependent Photoresistor and send this data over to another application via socket programming. The received data is then transformed into the corresponding shape/outline of the target object and displayed as a matrix. We will use Raspberry Pi for the same and have two Raspberry Pis talking via socket communication. The choice between LDR and IR sensors depends on the sensors available and their sensing angle as each sensor in our array needs to independently aquire data without the neighboring sensor disturbing it. 
 ### Block Diagram 
 ![block diagram](https://github.com/cu-ecen-aeld/final-project-chaisuresh/blob/master/wiki_images/Block-diagram.png)
 
@@ -40,38 +40,17 @@ Sensor data and other interface code will be in this [GithubLink](https://github
 
 ## Group Overview
 Sharath's responsibilities: 
-* LED array 
-* Make the data ready to Transmit
+* Create the 10x10 LED sensor array 
+* Process and organize the sensor data 
 * Compile and configure Buildroot
 * Process the received data to mirror the scanned object
 
 
 Chaithra's responsibilities: 
-* Interfacing and getting sensor data to R-Pi
+* Interfacing the sensor array with the R-Pi
 * Transmit over the socket
 * Receive data from the socket
-* Display this image in an appropriate format
+* Display this data in an appropriate format
 
 ## Schedule Page
 
-## Status Icons
-
-Please use these status icons for the status column:
-
-:x: Not started (Issue should include DoD)
-
-:heavy_check_mark: Complete (Issue should contain detail about implementation, DoD in description should be up to date)
-
-:heavy_plus_sign: In Progress (Issue have up to date DoD, should contain detail about status)
-
-:red_circle: Blocked (Issue should include DoD and contain link to blocker)
-
-## Project Backlog
-| Target Milestone | Status             | Owner            | Issue Link       |
-| ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :x:  |     TBD          |  |
-| Sprint 1     | :x:       |   TBD           |  |
-| Sprint 1     | :x:                |    TBD           |  |
-| Sprint 2     | :x:       | TBD              |  |
-| Sprint 2     | :x:       | TBD              |  |
-| Sprint 3     | :x:      | TBD              |  |
