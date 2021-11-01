@@ -33,7 +33,7 @@ Buildroot base for Transmitter will be in this [Github Link](https://github.com/
 
 Buildroot base for Receiver will be in this [Github Link](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala) 
 
-Sensor data and other interface code will be in a shared repository which is yet to be created. 
+Sensor data and other interface code will be in this [Shared Github Link](https://github.com/cu-ecen-aeld/final-project-chaithra-sharath)
 
 ## Team project members
 -Chaithra Suresh
