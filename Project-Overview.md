@@ -42,7 +42,17 @@ Sensor data and other interface code will be in this [Shared Github Link](https:
 ## Team project members
 -Chaithra Suresh
 
+Role
+
+* Hardware bring-up and interfacing with RPi
+* Integrate the sensor interfaced code with buildroot and program it to the RPi
+
 -Sharath Jonnala
+
+Role
+
+* Create algorithm for converting sensor data to a presentable format that represents the scanned object
+* Integrate the conversion algorithm with buildroot and program it to the other RPi
 
 ## Group Overview
 Sharath's responsibilities: 
