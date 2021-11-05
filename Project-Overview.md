@@ -5,6 +5,11 @@ This page is a template for final project related scheduling tasks
 # 2D Object Scanner 
 ## Overview
 The goal of this project is to create a 2D object scanner by creating a 10x10 array of IR emitter-receiver LEDs or a Light Dependent Photoresistor and send this data over to another application via socket programming. The received data is then transformed into the corresponding shape/outline of the target object and displayed as a matrix. We will use Raspberry Pi for the same and have two Raspberry Pis talking via socket communication. The choice between LDR and IR sensors depends on the sensors available and their sensing angle as each sensor in our array needs to independently acquire data without the neighboring sensor disturbing it. 
+
+### Motivation
+We got this idea when we were exploring projects based on IR leds online. We thought it would be cool if we can build our own scanner. 
+
+
 ### Block Diagram 
 ![block diagram](https://github.com/cu-ecen-aeld/final-project-chaisuresh/blob/master/wiki_images/Block-diagram.png)
 
