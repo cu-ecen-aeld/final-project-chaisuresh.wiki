@@ -44,15 +44,13 @@ Sensor data and other interface code will be in this [Shared Github Link](https:
 
 Role
 
-* Hardware bring-up and interfacing with RPi
-* Integrate the sensor interfaced code with buildroot and program it to the RPi
+- Hardware and Firmware Engineer
 
 -Sharath Jonnala
 
 Role
 
-* Create algorithm for converting sensor data to a presentable format that represents the scanned object
-* Integrate the conversion algorithm with buildroot and program it to the other RPi
+- Hardware and Firmware Engineer
 
 ## Group Overview
 Sharath's responsibilities: 
