@@ -11,9 +11,9 @@
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :x:  |     Chaithra          |  [Buildroot configuration for Transmitter](https://github.com/cu-ecen-aeld/final-project-chaisuresh/issues/1)|
+| Sprint 1     | :heavy_plus_sign:  |     Chaithra          |  [Buildroot configuration for Transmitter](https://github.com/cu-ecen-aeld/final-project-chaisuresh/issues/1)|
 | Sprint 1     | :heavy_check_mark:      |   Chaithra          | [Decide and Order Sensors](https://github.com/cu-ecen-aeld/final-project-chaisuresh/issues/2) |
-| Sprint 1     | :x:                |  Sharath           | [Buildroot configuration for receiver](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala/issues/1) |
+| Sprint 1     | :heavy_check_mark:                |  Sharath           | [Buildroot configuration for receiver](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala/issues/1) |
 | Sprint 1     | :red_circle:               |  Sharath           |  |
 | Sprint 1     | :x:     |   Chaithra          | [Interface Solar cell with Rpi](https://github.com/cu-ecen-aeld/final-project-chaisuresh/issues/3)|
 | Sprint 1     | :x:      |   Chaithra          |[Work on Smart LED array](https://github.com/cu-ecen-aeld/final-project-chaisuresh/issues/4)  |
