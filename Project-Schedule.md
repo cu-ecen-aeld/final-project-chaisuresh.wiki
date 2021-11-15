@@ -18,5 +18,5 @@
 | Sprint 2     | :heavy_check_mark:     |   Chaithra          | [Interface Solar cell with Rpi](https://github.com/cu-ecen-aeld/final-project-chaisuresh/issues/3)|
 | Sprint 2     | :heavy_check_mark:      |   Chaithra          |[Work on Smart LED array](https://github.com/cu-ecen-aeld/final-project-chaisuresh/issues/4)  |
 | Sprint 3     | :x:               |  Sharath           | [Interface Solar cell code with buildroot](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala/issues/2) |
-| Sprint 3     | :red_circle:              |  Chaithra           | [Display the scanned image on LCD](https://github.com/cu-ecen-aeld/final-project-chaisuresh/issues/5) |
-| Sprint 3     | :x:               |  Sharath           | [Implement Socket Programming](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala/issues/4) |
+| Sprint 3     | :heavy_plus_sign:             |  Chaithra           | [Display the scanned image on LCD](https://github.com/cu-ecen-aeld/final-project-chaisuresh/issues/5) |
+| Sprint 3     |:heavy_plus_sign:               |  Sharath           | [Implement Socket Programming](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala/issues/4) |
