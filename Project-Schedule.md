@@ -18,5 +18,5 @@
 | Sprint 2     | :heavy_check_mark:     |   Chaithra          | [Interface Solar cell with Rpi](https://github.com/cu-ecen-aeld/final-project-chaisuresh/issues/3)|
 | Sprint 2     | :heavy_check_mark:      |   Chaithra          |[Work on Smart LED array](https://github.com/cu-ecen-aeld/final-project-chaisuresh/issues/4)  |
 | Sprint 3     | :x:               |  Sharath           | [Represent the sensor data](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala/issues/2) |
-| Sprint 3     | :x:               |  Chaithra           | [Display the scanned image on LCD](https://github.com/cu-ecen-aeld/final-project-chaisuresh/issues/5) |
+| Sprint 3     | :red_circle:              |  Chaithra           | [Display the scanned image on LCD](https://github.com/cu-ecen-aeld/final-project-chaisuresh/issues/5) |
 | Sprint 3     | :x:               |  Sharath           | [Represent the sensor data](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala/issues/3) |
