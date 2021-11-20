@@ -20,3 +20,4 @@
 | Sprint 3     | :x:               |  Sharath           | [Interface Solar cell code with buildroot](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala/issues/2) |
 | Sprint 3     | :heavy_plus_sign:             |  Chaithra           | [Display the scanned image on LCD](https://github.com/cu-ecen-aeld/final-project-chaisuresh/issues/5) |
 | Sprint 3     |:heavy_plus_sign:               |  Sharath           | [Implement Socket Programming](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala/issues/4) |
+| Sprint 4    | :x:             |  Chaithra           | [Receive array over socket and display it as image on LCD](https://github.com/cu-ecen-aeld/final-project-chaisuresh/issues/6) |
