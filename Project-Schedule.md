@@ -21,4 +21,4 @@
 | Sprint 3     | :heavy_check_mark:             |  Chaithra           | [Display the scanned image on LCD](https://github.com/cu-ecen-aeld/final-project-chaisuresh/issues/5) |
 | Sprint 3     |:heavy_check_mark:               |  Sharath           | [Implement Socket Programming](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala/issues/4) |
 | Demo   | :x:             |  Chaithra           | [Receive array over socket and display it as image on LCD](https://github.com/cu-ecen-aeld/final-project-chaisuresh/issues/6) |
-| Demo    | :x:             |  Sharath            | [Transmitter final integration](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala/issues/5) |
+| Demo    | :heavy_plus_sign:             |  Sharath            | [Transmitter final integration](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala/issues/5) |
